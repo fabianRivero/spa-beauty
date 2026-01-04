@@ -1,0 +1,51 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  padding: 1.1rem;
+  align-items: center;
+  font-size: 15px;
+}
+header img {
+  height: 1.2rem;
+}
+header ul {
+  position: relative;
+  right: 1.4rem;
+  display: flex;
+  gap: 3.5rem;
+  list-style: none;
+}
+header ul li {
+  color: #264065;
+}
+header ul li a {
+  color: #264065;
+  text-decoration: none;
+}
+header ul li.more {
+  cursor: pointer;
+  display: flex;
+  gap: 3px;
+  align-items: bottom;
+}
+header ul div {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+header ul div li {
+  cursor: pointer;
+}
+header ul div .signin {
+  text-decoration: underline;
+}
+header ul div .signup {
+  cursor: pointer;
+  background-color: #264065;
+  color: white;
+  padding: 15px 27px;
+  border: none;
+  border-radius: 32px;
+}
+
+/*# sourceMappingURL=header.css.map */

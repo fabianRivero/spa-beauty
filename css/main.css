@@ -1,0 +1,115 @@
+main {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 9%;
+}
+main .left {
+  margin-top: -2vh;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 6vh;
+}
+main .left .main-content h1 {
+  font-size: 3.5rem;
+  max-width: 58%;
+  font-weight: bold;
+  color: #264065;
+}
+main .left .main-content p {
+  font-size: 1.25rem;
+  color: #909090;
+  max-width: 37rem;
+}
+main .left .main-content .buttons {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+main .left .main-content .buttons button {
+  cursor: pointer;
+  font-size: 1rem;
+  background-color: #264065;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 32px;
+}
+main .left .main-content .buttons div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+main .left .main-content .buttons div img {
+  border-radius: 100px;
+  padding: 7px;
+  box-shadow: 0px 0px 30px 5px rgba(155, 154, 154, 0.5);
+  cursor: pointer;
+}
+main .left .main-content .buttons div span {
+  font-size: 1rem;
+  color: #264065;
+  cursor: pointer;
+}
+main .left .stats-container {
+  display: flex;
+  margin-top: 30px;
+  background-color: white;
+  z-index: -10;
+  max-width: 28rem;
+  justify-content: space-between;
+  padding: 20px 25px;
+  border-radius: 15px;
+}
+main .left .stats-container .stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main .left .stats-container .stat .img-container {
+  background-color: #A9D6CB;
+  padding: 2px;
+  border-radius: 100px;
+}
+main .left .stats-container .stat .stat-number {
+  margin-top: 5px;
+  font-size: 1.5rem;
+  color: #264065;
+}
+main .left .stats-container .stat p {
+  font-size: 0.8rem;
+  width: 6rem;
+  text-align: center;
+  color: #909090;
+}
+main .right {
+  max-width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  position: absolute;
+  right: 3%;
+  bottom: 5%;
+}
+main .right div {
+  width: 70%;
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 17px;
+  padding: 12px;
+  font-size: 0.9rem;
+}
+main .right div img {
+  width: 20px;
+  margin-bottom: -10px;
+}
+main .right div span {
+  font-weight: bold;
+  color: #264065;
+}
+main .right div:first-of-type {
+  align-self: end;
+}
+
+/*# sourceMappingURL=main.css.map */
